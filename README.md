@@ -217,7 +217,7 @@ $env:DB_URL = "jdbc:mysql://localhost:3306/findit_test?createDatabaseIfNotExist=
 
 ### Continuous integration
 
-`.github/workflows/ci.yml` runs on every push and pull request: the JUnit tests, the frontend lint and build, then the Postman collection and the Selenium tests against a temporary MySQL. The workflow has not been run yet, because the project is not on GitHub yet; check the **Actions** tab after your first push.
+`.github/workflows/ci.yml` runs on every push and pull request: the JUnit tests, the frontend lint and build, then the Postman collection and the Selenium tests against a temporary MySQL. Results are on the repository's **Actions** tab.
 
 ### Documents
 

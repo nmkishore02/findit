@@ -261,7 +261,6 @@ These are known and not fixed. They are listed so the limits of the application 
 | OBS-03 | Login attempts were not limited. | **Resolved** – 5 wrong passwords lock the email for 15 minutes (TC-LOCK-01 to 07). |
 | OBS-05 | The login lock is per email address. | Someone who knows a user's email can lock that account for 15 minutes on purpose. |
 | OBS-06 | Photos are stored on the server's disk and login counts in memory. | Fine for one server; not shared between several servers, and the counts reset on restart. |
-| OBS-07 | The GitHub Actions workflow has not been run. | It can only run after the project is pushed to GitHub. |
 | OBS-04 | The browser console shows `401` for `/api/auth/me` when nobody is logged in. | None. It is the session check working as designed. |
 
 ## What was not tested
