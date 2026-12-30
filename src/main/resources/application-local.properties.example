@@ -1,0 +1,4 @@
+# Copy this file to application-local.properties (same folder) and put in
+# your own MySQL username and password. The copy is ignored by Git.
+spring.datasource.username=root
+spring.datasource.password=your_mysql_password_here
