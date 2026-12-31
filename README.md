@@ -21,6 +21,22 @@ FindIt lets people report items they have **lost** or **found**, search the repo
 - **Dashboard** – your profile, your counts, and your own reports with Edit / Mark claimed / Delete.
 - **Security** – you must be logged in to create a report, and only the person who created a report can edit or delete it. Contact emails are shown only to logged-in users. After 5 wrong passwords an email is locked for 15 minutes.
 
+## Screenshots
+
+The data shown is sample data.
+
+| Browse and search | Item detail (owner view) |
+|---|---|
+| ![Home page with search, filters and item cards](docs/screenshots/01-home.png) | ![Item detail page with photo and owner actions](docs/screenshots/04-item-detail.png) |
+
+| Dashboard | Report an item |
+|---|---|
+| ![Dashboard with profile, counters and my reports](docs/screenshots/06-dashboard.png) | ![Report form](docs/screenshots/05-report-form.png) |
+
+| Login | Register | Mobile |
+|---|---|---|
+| ![Login page](docs/screenshots/02-login.png) | ![Register page](docs/screenshots/03-register.png) | ![Home page on a phone-sized screen](docs/screenshots/07-mobile.png) |
+
 ## Project structure
 
 ```
